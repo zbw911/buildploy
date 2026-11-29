@@ -4,11 +4,13 @@
 
 与 AI 一起构建 **Web、微信小程序与 Android 应用**，连接业务数据和处理流程，在对应目标端预览、验证与交付。企业还可以构建通过自然语言使用业务能力的企业应用，并按需选择 **云端服务或私有化部署**。
 
-[在线文档](https://www.buildploy.com/docs/) · [进入工作台](https://code.buildploy.com/) · [访问官网](https://www.buildploy.com/) · [快速入门](docs/quick-start.md) · [反馈问题](https://github.com/zbw911/buildploy/issues/new/choose)
+[产品能力](docs/features.md) · [整体架构](docs/architecture.md) · [快速入门](docs/quick-start.md) · [AI Builder 使用](docs/ai-builder.md) · [更新日志](docs/updates/README.md)
 
-[![Buildploy Studio：AI Builder 编写的企业业务应用与设备申请界面](assets/screenshots/builder-enterprise-system.png)](docs/enterprise.md)
+[在线文档](https://www.buildploy.com/docs/) · [进入工作台](https://code.buildploy.com/) · [访问官网](https://www.buildploy.com/) · [反馈问题](https://github.com/zbw911/buildploy/issues/new/choose)
 
-*企业案例业务源码由产品内 AI Builder 编写；人工完成企业模板初始化、账号与私有运行配置，以及运行验收。[查看真实企业案例 →](docs/enterprise.md)*
+[![Buildploy Studio 工作区中的 AI Builder 会话、项目源码与小程序预览](assets/screenshots/ai-builder-workspace-preview.png)](docs/showcase.md)
+
+*在同一工作区查看 AI Builder 会话、项目源码与小程序预览。[查看核心功能 UI →](docs/showcase.md)*
 
 ## 从需求到应用，在一处连起来
 
@@ -23,14 +25,14 @@
 
 围绕 **Web、微信小程序、Android 和业务接口**组织应用能力；各目标端的可用操作与运行环境见[功能全景](docs/features.md)。
 
-通过浏览器进入在线工作台，也可以使用 [Windows 桌面版](docs/desktop.md)连接本地工程与工具；桌面客户端当前面向内部试用。面向企业 AI 化的应用架构与场景案例，见[企业应用与 AI 协作](docs/enterprise.md)；平台与业务应用的部署选择见[云端与私有化部署](docs/enterprise.md#云端与私有化部署)。
+通过浏览器进入在线工作台，也可以使用 [Windows 桌面版](docs/desktop.md)连接本地工程与工具。面向企业 AI 化的应用架构与场景案例，见[企业应用与 AI 协作](docs/enterprise.md)；平台与业务应用的部署选择见[云端与私有化部署](docs/enterprise.md#云端与私有化部署)。
 
 ## 认识 Buildploy
 
 | 从这里了解 | 你将看到 |
 | --- | --- |
-| [整体架构](docs/architecture.md) | 工作台、AI、项目工程、业务资源与交付目标如何连接。 |
 | [功能全景](docs/features.md) | 从需求表达、协作开发到运行验证和交付的完整路径。 |
+| [整体架构](docs/architecture.md) | 工作台、AI、项目工程、业务资源与交付目标如何连接。 |
 | [核心功能 UI](docs/showcase.md) | 查看 AI Builder 真实创建的企业应用和小程序，以及工作台、业务流程、数据与交付入口。 |
 | [小程序与 Android 预览](docs/mobile-preview.md) | 真实目标端中的应用界面、页面交互与状态变化。 |
 | [桌面版支持](docs/desktop.md) | Windows 客户端、本地 Git 工程、工具检测与原生目标端验证。 |

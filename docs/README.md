@@ -1,30 +1,45 @@
-# Buildploy 使用文档
+# Buildploy 文档导航
 
-Buildploy 将 AI 协作、应用源码、业务数据、预览验证和交付连接在一个工作台。本目录面向云端服务及企业部署环境的用户，从产品全景到第一次实际构建逐步展开。
+建议先了解 Buildploy 的产品能力和整体架构，再开始构建应用。准备动手时，可以直接进入快速入门。
 
-## 先了解产品
+## 产品
 
-- [整体架构](architecture.md)：工作台、项目工程、资源与交付目标之间的关系。
-- [功能全景](features.md)：从需求到应用，能完成哪些工作、带来什么价值。
-- [核心功能 UI](showcase.md)：围绕订单运营台查看典型界面和应用成果。
-- [小程序与 Android 实际预览](mobile-preview.md)：在目标端中运行应用，查看原生界面和真实交互。
-- [桌面版支持](desktop.md)：Windows 工作台、本地工程与原生工具接入。
-- [企业应用与 AI 协作](enterprise.md)：图解应用如何连接企业数据、业务工具与人工流程，展示销售分析和申请办理案例。
-- [云端与私有化部署](enterprise.md#云端与私有化部署)：平台服务与业务应用的部署选择、网络与资源配套。
-- [关于 AI Native 的理解](ai-native.md)：关于人的主导权、系统可靠性、模型替换及既有设施协作的一些思考。
+- [产品概览](../README.md)：了解 Buildploy 的定位、使用场景和体验入口。
+- [功能全景](features.md)：按开发和交付路径查看当前产品能力。
+
+## 架构
+
+- [整体架构](architecture.md)：了解工作台、AI、项目工程、业务资源和交付目标之间的关系。
 
 ## 开始使用
 
-- [快速入门](quick-start.md)：描述需求、构建、预览、验证与交付。
-- [模型及资源自主接入](model-and-resource-access.md)：平台额度、自带模型、业务资源与交付凭据的配置及支持范围。
-- [微信小程序配置](wechat-miniapp-configuration.md)：配置 AppID、上传私钥、服务器出口 IP 白名单，以及按需接入业务微信登录。
-- [常见问题](faq.md)：产品入口、目标端、运行结果与反馈方式。
+- [快速入门](quick-start.md)：通过订单应用完成需求说明、源码检查、预览和迭代。
+- [AI Builder 使用](ai-builder.md)：在同一项目和会话中组织需求、检查修改并继续迭代。
+- [常见问题](faq.md)：查找产品入口、目标端和运行结果相关说明。
 
-## 反馈与后续方向
+## 配置与交付
 
-- [反馈与文档贡献](../CONTRIBUTING.md)：报告问题、提出建议或修正文档。
-- [路线图](roadmap.md)：根据实际需求推进的后续扩展方向。
+- [模型及资源自主接入](model-and-resource-access.md)：查看模型、业务资源和交付凭据的配置方式与支持范围。
+- [预览验证与交付](preview-and-delivery.md)：核对 Web、小程序与 Android 的运行和交付结果。
+- [微信小程序配置](wechat-miniapp-configuration.md)：配置 AppID、上传私钥、服务器出口 IP 白名单及业务登录。
+- [桌面版支持](desktop.md)：了解 Windows 工作台、本地工程与原生工具接入。
+
+## 案例
+
+- [核心功能 UI](showcase.md)：查看工作台、业务流程、数据和交付案例。
+- [小程序与 Android 实际预览](mobile-preview.md)：查看原生目标端的运行画面和交互范围。
+- [企业应用与 AI 协作](enterprise.md)：了解业务助手、业务权限和人工流程。
+
+## 更新日志
+
+- [Buildploy 更新日志](updates/README.md)：按日期查看 Git 中记录的功能新增和用户可见改进。
+
+## 设计与反馈
+
+- [关于 AI Native 的理解](ai-native.md)：阅读产品对人的主导权、系统可靠性和模型协作的思考。
+- [路线图](roadmap.md)：查看后续方向。
+- [反馈与文档贡献](../CONTRIBUTING.md)：提交问题、建议或文档修改。
 
 [进入工作台](https://code.buildploy.com/) · [返回仓库首页](../README.md)
 
-产品持续迭代，具体控件名称和可用操作以当前工作台为准。文档未覆盖的用法可以通过 [Issue](https://github.com/zbw911/buildploy/issues/new/choose) 提问。
+产品持续迭代，具体控件名称和可用操作以当前工作台为准。公开指南未覆盖的用法可以通过 [Issue](https://github.com/zbw911/buildploy/issues/new/choose) 提问。

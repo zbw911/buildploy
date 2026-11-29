@@ -6,6 +6,18 @@
   sidebar.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
   document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
 
+  sidebar.querySelectorAll('.nav-group-toggle').forEach(toggle => {
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      const links = document.getElementById(toggle.getAttribute('aria-controls'));
+      const group = toggle.closest('.nav-group');
+      const title = group.querySelector('.nav-group-title').textContent;
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      toggle.setAttribute('aria-label', `${expanded ? '展开' : '折叠'}${title}`);
+      links.hidden = expanded;
+    });
+  });
+
   const imageDialog = document.querySelector('.image-dialog'), preview = imageDialog.querySelector('img');
   let imageTrigger;
   document.querySelectorAll('.markdown-body img').forEach(img => {

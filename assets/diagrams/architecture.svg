@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1280" viewBox="0 0 1200 1280" role="img" aria-labelledby="title desc">
-<title id="title">Buildploy 产品架构</title><desc id="desc">通过浏览器工作台或 Windows 桌面版进入 Studio，平台支持云端服务与企业私有化部署，围绕同一项目工程协作开发并交付应用；业务应用可在云端或企业内网独立运行。Windows 桌面版当前为内部试用。</desc>
+<title id="title">Buildploy 产品架构</title><desc id="desc">通过浏览器工作台或 Windows 桌面版进入 Studio，平台支持云端服务与企业私有化部署，围绕同一项目工程协作开发并交付应用；业务应用可在云端或企业内网独立运行。</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94a8c8"/></marker></defs>
 <style>text{font-family:Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif;}.eyebrow{font-size:15px;font-weight:700;letter-spacing:2px;fill:#3861d9}.title{font-size:34px;font-weight:700;fill:#17233d}.label{font-size:22px;font-weight:700;fill:#17233d}.body{font-size:17px;fill:#576880}.small{font-size:15px;fill:#66768d}.line{fill:none;stroke:#94a8c8;stroke-width:2;marker-end:url(#arrow);stroke-linejoin:round}.muted{fill:#78879d}.white{fill:white}</style>
 <rect width="1200" height="1280" rx="20" fill="#fff"/>
@@ -26,7 +26,7 @@
 <text x="98" y="382" class="label" >浏览器工作台</text>
 <text x="98" y="409" class="small" >在线登录 · 项目协作 · 应用开发</text>
 <rect x="610" y="354" width="510" height="70" rx="12" fill="#ecf8f7" stroke="#d3ece8"/>
-<text x="628" y="382" class="label" >Windows 桌面版 · 内部试用</text>
+<text x="628" y="382" class="label" >Windows 桌面版</text>
 <text x="628" y="409" class="small" >本地 Git · 用户终端 · Android / 微信工具</text>
 <rect x="80" y="452" width="245" height="114" rx="12" fill="#fff" stroke="#e1e7f5"/>
 <rect x="80" y="467" width="4" height="23" rx="2" fill="#345fe6"/>
@@ -82,5 +82,5 @@
 <text x="78" y="1179" class="small" >开发协作保留明确的权限边界</text>
 <text x="630" y="1150" class="body" >业务工具 · 数据权限 · 应用内 Agent</text>
 <text x="630" y="1179" class="small" >固定应用包可在云端或企业内网独立运行</text>
-<text x="50" y="1247" class="small" >各端分别配置与验证；桌面首版为 Windows x64 内部试用，企业应用按业务需求配置与扩展。</text>
+<text x="50" y="1247" class="small" >各端分别配置与验证；桌面版支持 Windows x64，企业应用按业务需求配置与扩展。</text>
 </svg>

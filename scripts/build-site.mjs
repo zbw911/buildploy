@@ -8,11 +8,21 @@ const root = fileURLToPath(new URL('..', import.meta.url));
 const output = resolve(root, 'dist');
 const repository = 'https://github.com/zbw911/buildploy';
 const docsDirectory = 'docs';
+const analyticsMeasurementId = 'G-NFDF2WJQ7C';
+const analyticsTag = `<script async src="https://www.googletagmanager.com/gtag/js?id=${analyticsMeasurementId}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', '${analyticsMeasurementId}');
+</script>`;
+const addAnalyticsTag = html => html.replace('</head>', `${analyticsTag}\n</head>`);
 const orderedSources = [
   'README.md', 'docs/README.md', 'docs/architecture.md', 'docs/features.md',
   'docs/showcase.md', 'docs/mobile-preview.md', 'docs/desktop.md', 'docs/enterprise.md',
   'docs/ai-native.md', 'docs/quick-start.md', 'docs/model-and-resource-access.md', 'docs/wechat-miniapp-configuration.md',
-  'docs/faq.md', 'docs/roadmap.md', 'CONTRIBUTING.md',
+  'docs/faq.md', 'docs/roadmap.md', 'docs/ai-builder.md', 'docs/preview-and-delivery.md',
+  'docs/updates/README.md', 'CONTRIBUTING.md',
 ];
 const htmlPath = path => path === 'README.md' ? 'index.html'
   : path.endsWith('/README.md') ? path.slice(0, -9) + 'index.html'
@@ -89,6 +99,8 @@ await readFile(resolve(home, 'index.html'));
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await cp(home, output, { recursive: true });
+const homepagePath = resolve(output, 'index.html');
+await writeFile(homepagePath, addAnalyticsTag(await readFile(homepagePath, 'utf8')));
 await cp(resolve(root, 'assets'), resolve(output, docsDirectory, 'assets'), { recursive: true });
 await mkdir(resolve(output, docsDirectory, 'site-assets'), { recursive: true });
 for (const entry of await readdir(website, { withFileTypes: true })) {
@@ -108,7 +120,7 @@ for (const original of pages) {
     sourcePath: item.sourcePath, outputPath: item.outputPath, title: item.title, description: item.description,
     href: relativeHref(page.outputPath, item.outputPath), current: item.sourcePath === page.sourcePath,
   }));
-  const html = renderPage({ contentHtml: convertContentLinks(page.contentHtml, page), page, navigation, pages: navigation });
+  const html = addAnalyticsTag(renderPage({ contentHtml: convertContentLinks(page.contentHtml, page), page, navigation, pages: navigation }));
   const target = resolve(output, page.outputPath);
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, html);
