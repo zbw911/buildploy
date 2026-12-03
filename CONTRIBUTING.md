@@ -26,23 +26,3 @@ Issue 是公开内容。请删除密码、Token、Cookie、数据库连接串、
 性能优化优先描述用户能感知的变化。只有数据来自贴近实际使用、可重复验证的前后对比时，才写具体数字，并注明适用场景。
 
 保留适用条件和实验性说明，每条链接到长期维护的操作指南。提交前运行 `npm ci`、`npm run build` 和 `python3 scripts/test-deploy-site.py`，检查搜索索引和相对链接。
-
-## 官网与文档构建发布
-
-官网首页由 `website/home/index.html` 维护，文档正文使用仓库中的 Markdown。执行 `npm ci`、`npm run build`，可一次生成 `dist/`：根目录为官网，`docs/` 为完整文档，图片与页面资源随同交付。构建会检查站内链接、锚点和图片；使用本地静态 HTTP 服务预览整个 `dist/`，即可在首页与文档间往返。
-
-官网、文档、样式或构建配置更新到 `main` 后，GitHub Actions 统一构建并发布。维护者也可以进入[发布工作流](https://github.com/zbw911/buildploy/actions/workflows/publish-docs.yml)，选择 **Run workflow** 手动发布 `main` 当前版本。两部分使用同一产物与源码版本，发布状态和错误原因在同一工作流查看。
-
-首次接入服务器时，维护者需要安装仓库中的 `scripts/deploy-site.py` 到独立部署目录的 `bin/`，并为专用发布账号配置该目录的写权限。仓库 Actions Secrets 使用以下名称；实际值仅在 GitHub 的 Secrets 中保存：
-
-| Secret | 用途 |
-| --- | --- |
-| `DOCS_ECS_HOST` | 目标服务器地址。 |
-| `DOCS_ECS_PORT` | SSH 端口，未设置时使用 22。 |
-| `DOCS_ECS_USER` | 仅负责文档目录的发布账号。 |
-| `DOCS_ECS_SSH_KEY` | 对应该账号的专用 SSH 私钥。 |
-| `DOCS_ECS_KNOWN_HOSTS` | 已通过可信连接核验的服务器公钥记录。 |
-
-可通过仓库变量 `DOCS_DEPLOY_ROOT` 指定独立部署目录，通过 `SITE_PUBLIC_URL` 指定统一站点的上线验证地址。工作流复用已有专用发布身份，通过 SSH 上传一个构建产物；服务器核对源码提交及完整文件摘要后，原子切换 `current`，再检查公网入口实际提供的版本。构建或产物校验失败时保留现有版本；发布不涉及平台应用或数据库。
-
-首次从独立文档站迁移时，须同时将官网根路径指向统一产物、`/docs/` 指向产物内的 `docs/` 子目录，保留现有文档访问地址。先完成本地效果确认和路由切换准备，再推送会触发发布的改动。
