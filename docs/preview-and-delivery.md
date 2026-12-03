@@ -22,6 +22,17 @@
 
 配置入口与 AppID、私钥和网络要求见[微信小程序配置](wechat-miniapp-configuration.md)。现有游客预览案例的范围见[小程序与 Android 实际预览](mobile-preview.md)。
 
+## 微信小游戏
+
+在应用页选择「微信小游戏」作为目标端，构建后打开模拟器预览。直接操作游戏，检查画面和触控反馈。
+
+这段录屏展示《霓虹裂谷》在工作区游客预览中的变道、冲刺和分数变化。
+
+<video autoplay muted playsinline controls width="340" style="display:block;max-width:100%;height:auto" poster="../assets/screenshots/wechat-minigame-neon-rift.jpg" aria-label="《霓虹裂谷》微信小游戏预览实录">
+  <source src="../assets/videos/wechat-minigame-neon-rift.mp4" type="video/mp4">
+  <a href="../assets/videos/wechat-minigame-neon-rift.mp4">打开《霓虹裂谷》预览视频</a>
+</video>
+
 ## Android 应用
 
 先查看 Android 构建任务和 APK 产物，再将对应文件安装到目标设备或模拟器，打开应用并检查页面跳转、数据变化和重启后的状态。APK 构建成功不等于已验证设备运行，独立模拟器中的结果也要与当前产物来源对应。
