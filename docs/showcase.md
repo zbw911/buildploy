@@ -1,36 +1,47 @@
 # 核心功能 UI
 
-先看 AI Builder 实际创建的企业业务应用与小程序，再通过“订单运营台”演示项目查看业务流程、数据与交付入口。
+查看网页桌面、企业应用与小程序的演示，再通过“订单运营台”了解业务流程、数据与交付入口。
 
 [文档目录](README.md) · [整体架构](architecture.md) · [功能全景](features.md)
 
-> 本页使用虚构数据。企业案例的业务源码与“某某工作台”小程序工程由产品内 AI Builder 生成，人工准备和验收范围见各案例说明。订单运营台与相关示例会话是为文档准备的本地展示素材，不作为 AI Builder 实际生成记录。本次案例均未执行线上发布。
+## 多 Agent 协作搭建网页桌面
 
-## AI Builder 真实创建的企业应用
+这个案例用 AI Builder 把桌面界面设计做成可在浏览器里操作的网页。项目指令为一个主 Agent 和三个子 Agent 约定了分工。
 
-在企业工作台底座上，向 AI Builder 描述员工设备查询与电脑更换申请需求，由它编写设备与申请相关业务源码，并在系统中查看设备列表与申请入口。展示名称与姓名经人工匿名化后，从原项目重新截图。人工完成企业模板初始化、账号与私有运行配置，以及运行验收。
+<a href="../assets/downloads/multi-agent-web-desktop/AGENTS.md" download="AGENTS.md">下载案例 AGENTS.md</a> · [打开网页桌面演示](https://puc9cqlan15.runapp.buildploy.com/apps/windows-desktop/)
 
-![Buildploy 原项目与企业工作台中的设备列表、申请入口](../assets/screenshots/builder-enterprise-system.png)
+| 角色 | 分工 |
+| --- | --- |
+| 唐僧（主 Agent） | 确定任务范围、协调分工并整合结果。 |
+| 孙悟空 | 负责把设计图做成桌面界面。 |
+| 猪八戒 | 负责菜单、窗口和应用等交互。 |
+| 沙悟净 | 对照设计检查整合后的效果，操作主要流程并复验修复。 |
 
-*企业案例的业务源码由产品内 AI Builder 编写。画面展示真实系统中的设备界面与业务入口。*
+![网页桌面演示中打开的开始菜单和任务栏](../assets/screenshots/multi-agent-web-desktop.png)
 
-应用内业务助手将员工的自然语言需求连接到设备查询和申请办理。真实模型已读取设备信息、创建一条设备申请，并在回复中给出对应业务记录入口。
+在演示里可以打开开始菜单，搜索并启动记事本，然后在窗口里输入文字。[了解多 Agent 协作](ai-builder.md#使用技能与多-agent)
 
-![企业业务助手在原项目中实际查询本人设备](../assets/screenshots/builder-enterprise-assistant.png)
+## 企业应用演示
 
-*已验证真实模型查询、单条申请创建与对应记录入口；员工越权审批被拒绝，主管通过页面批准后进入待交付。画面为匿名化后的只读查询，原申请保留。[查看企业应用的能力与验收范围 →](enterprise.md)*
+AI Builder 在企业工作台模板上编写员工设备查询和电脑更换申请功能。人工初始化模板、准备账号和运行环境，并完成验收。
 
-## AI Builder 真实创建的小程序
+![企业工作台演示中的设备列表和申请入口](../assets/screenshots/builder-enterprise-system.png)
 
-向 AI Builder 描述企业待办、事项详情与状态处理需求，由它在项目内生成微信原生小程序源码，并执行工程构建和平台预览。此案例经过人工补充指令，逐步完成初始化、依赖准备与运行；匿名化后从同一项目重新构建，画面展示项目与实际预览。
+在验收中，业务助手查询了设备、创建了一条演示申请，并在回复中提供了记录入口。
 
-![AI Builder 创建的项目应用与平台内微信小程序预览](../assets/screenshots/builder-miniapp-system.png)
+![企业业务助手查询演示设备](../assets/screenshots/builder-enterprise-assistant.png)
 
-*同一工作台中的原应用工程与真实目标端预览。小程序以游客身份运行，使用虚构的本地演示数据。*
+[查看电脑更换申请流程](enterprise.md#电脑更换申请演示)
 
-![AI Builder 创建的某某工作台小程序实际运行画面](../assets/screenshots/builder-miniapp-preview.png)
+## 微信小程序演示
 
-*已验证工程生成、构建与平台游客预览。原始验收由 AI Builder 完成审批交互，本次匿名化后由人工通过真实页面复验；详情进入“待交付”且保留意见；返回首页后，待审批／待交付／已处理统计为 1／1／1，采购事项显示“待交付”。[查看审批结果](../assets/screenshots/builder-miniapp-approval.png)。重启后的状态保留、真实微信登录与支付尚未验收。*
+AI Builder 根据人工补充的指令生成并构建“某某工作台”小程序，在平台内以游客身份预览待办、详情和状态处理。
+
+![工作台中的微信小程序工程和游客预览](../assets/screenshots/builder-miniapp-system.png)
+
+![某某工作台小程序游客预览画面](../assets/screenshots/builder-miniapp-preview.png)
+
+审批后保留意见，事项进入待交付，首页统计随之更新。[查看小程序演示](mobile-preview.md#微信小程序)
 
 ## 1. 围绕同一个项目协作
 
@@ -38,15 +49,11 @@
 
 ![Studio 工作台：订单演示工程、源码与 AI 协作区域](../assets/screenshots/studio-overview.png)
 
-*当前 Studio 界面，使用演示工程；AI 栏展示示例需求与协作会话。*
-
 ## 2. 从需求到可交互的应用
 
 订单运营台提供概览指标、订单列表、搜索、状态筛选和详情，并可以创建订单、确认发货。统计随演示操作更新，刷新后保留本地状态。
 
 ![订单运营台：统计概览、趋势与订单管理](../assets/screenshots/orders-app.png)
-
-*实际运行的本地演示应用，使用虚构数据和浏览器本地存储。可按自己的业务继续扩展数据与处理逻辑。*
 
 ## 3. 理解业务处理流程
 
@@ -54,15 +61,13 @@ Workflow 将业务处理写在源码中，流程图从源码派生，帮助查�
 
 ![Workflow：订单处理源码与派生流程图](../assets/screenshots/workflow.png)
 
-*当前业务流程界面与演示源码；图中展示处理结构。*
-
 ## 4. 查看业务数据与结构
 
-在数据源界面组织连接信息、查看表结构与数据。在连接真实业务前，可以先确认字段、访问权限和查询需求，再按实际环境验证。
+在数据源界面组织连接信息、查看表结构与数据。连接生产数据前，可以先用测试数据核对字段、访问权限和查询需求。
 
 ![数据源：示例订单表结构与数据浏览](../assets/screenshots/datasource.png)
 
-*当前数据源界面，展示隔离的示例结构与数据；此图不表示已连接真实业务库。配置支持范围见[资源接入指引](model-and-resource-access.md)。*
+配置方法见[资源接入指引](model-and-resource-access.md)。
 
 ## 5. 预览并检查实际效果
 
@@ -70,16 +75,12 @@ Workflow 将业务处理写在源码中，流程图从源码派生，帮助查�
 
 ![应用预览：在工作台中查看订单运营台](../assets/screenshots/application-preview.png)
 
-*预览区域加载本地演示应用的真实构建产物；应用本地构建与平台操作结果分别核对。*
-
 ## 6. 选择交付内容与目标
 
 交付入口将应用、业务接口与目标配置组织在一起。根据业务需要选择内容和目标，再查看实际任务、产物与访问入口。
 
 ![交付中心：应用、业务接口和交付目标配置](../assets/screenshots/delivery.png)
 
-*当前交付界面与演示配置，展示操作入口；本次案例未执行线上发布。*
-
-微信小程序与 Android 的原生目标端运行画面，见[多端实际预览](mobile-preview.md)。上方订单相关图片展示共用工作台组件与本地演示应用；Windows 客户端的本机接入见[桌面版支持](desktop.md)，企业业务助手的界面与验收范围见[企业应用案例](enterprise.md)。
+微信小程序与 Android 的运行画面见[多端演示](mobile-preview.md)。Windows 客户端的本机接入见[桌面版支持](desktop.md)，企业业务助手的界面和操作见[企业应用案例](enterprise.md)。
 
 开始构建自己的应用，可以从[快速入门](quick-start.md)进入。已有场景但不确定如何组织时，先描述使用者、关键数据和最重要的一步操作。

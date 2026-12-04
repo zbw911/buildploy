@@ -26,8 +26,9 @@
 
 ## 案例
 
+- [多 Agent 协作搭建网页桌面](showcase.md#多-agent-协作搭建网页桌面)：查看四个角色的分工，并试用网页演示。
 - [核心功能 UI](showcase.md)：查看工作台、业务流程、数据和交付案例。
-- [小程序与 Android 实际预览](mobile-preview.md)：查看原生目标端的运行画面和交互范围。
+- [小程序与 Android 演示](mobile-preview.md)：查看游客预览和独立模拟器中的运行画面与交互范围。
 - [企业应用与 AI 协作](enterprise.md)：了解业务助手、业务权限和人工流程。
 
 ## 更新日志

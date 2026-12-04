@@ -16,9 +16,9 @@
 
 | 你想完成的事 | Buildploy 提供的能力 |
 | --- | --- |
-| 把业务想法变成应用 | 用自然语言与 AI 协作，查看和调整真实项目源码，逐步完善页面与功能。 |
+| 把业务想法变成应用 | 用自然语言与 AI 协作，查看和调整项目源码，逐步完善页面与功能。 |
 | 让页面连接业务 | 通过数据源、业务工作流与 API，把界面操作和业务处理接起来。 |
-| 预览并交付多端应用 | 在 Web、微信小程序与 Android 的对应环境中查看真实效果、验证关键操作，再按目标打包交付。 |
+| 预览并交付多端应用 | 在 Web、微信小程序与 Android 的对应环境中预览应用、验证关键操作，再按目标打包交付。 |
 | 使用自己的工程与工具 | 通过 Windows 桌面版接入本地 Git 工程，结合 Android、微信等原生工具推进开发。 |
 | 帮助企业实现 AI 化 | 构建带有业务助手的企业应用，让员工通过自然语言调用授权业务工具，连接查询分析、业务办理与人工协作。 |
 | 选择适合企业的部署方式 | 使用云端平台服务，或在企业私有环境部署平台；业务应用也可部署到云端或企业内网。 |
@@ -33,29 +33,29 @@
 | --- | --- |
 | [功能全景](docs/features.md) | 从需求表达、协作开发到运行验证和交付的完整路径。 |
 | [整体架构](docs/architecture.md) | 工作台、AI、项目工程、业务资源与交付目标如何连接。 |
-| [核心功能 UI](docs/showcase.md) | 查看 AI Builder 真实创建的企业应用和小程序，以及工作台、业务流程、数据与交付入口。 |
-| [小程序与 Android 预览](docs/mobile-preview.md) | 真实目标端中的应用界面、页面交互与状态变化。 |
+| [核心功能 UI](docs/showcase.md) | 查看企业应用和小程序演示，以及工作台、业务流程、数据与交付入口。 |
+| [小程序与 Android 演示](docs/mobile-preview.md) | 查看小程序游客预览和 Android 模拟器里的界面与操作。 |
 | [桌面版支持](docs/desktop.md) | Windows 客户端、本地 Git 工程、工具检测与原生目标端验证。 |
 | [企业应用与 AI 协作](docs/enterprise.md) | 用图解和案例了解 AI 如何连接企业数据、业务工具、权限和人工流程。 |
 
-## 小程序与 Android，看见真实运行效果
+## 小程序与 Android 预览演示
 
-让产品内 AI Builder 创建“某某工作台”，生成微信原生小程序与 Android 原生工程，并在真实目标端检查业务待办、详情与状态处理。
+查看“某某工作台”在微信小程序游客预览和 Android 模拟器里的待办与采购审批流程。
 
 <table>
 <tr><th>微信小程序</th><th>Android 应用</th></tr>
-<tr><td align="center"><a href="docs/mobile-preview.md#微信小程序"><img src="assets/screenshots/builder-miniapp-preview.png" alt="AI Builder 创建的小程序在平台内的实际游客预览" width="240" /></a></td><td align="center"><a href="docs/mobile-preview.md#android-应用"><img src="assets/screenshots/builder-android-preview.png" alt="AI Builder 产出的 APK 在专属 Android 模拟器中实际运行" width="240" /></a></td></tr>
+<tr><td align="center"><a href="docs/mobile-preview.md#微信小程序"><img src="assets/screenshots/builder-miniapp-preview.png" alt="某某工作台小程序游客预览" width="240" /></a></td><td align="center"><a href="docs/mobile-preview.md#android-应用"><img src="assets/screenshots/builder-android-preview.png" alt="某某工作台在独立 Android 模拟器中的待办首页" width="240" /></a></td></tr>
 </table>
 
-*小程序由 AI Builder 创建并完成平台游客预览与审批交互；Android 由 AI Builder 生成并构建，人工在专属模拟器验收，本次平台内设备预览尚未通过。均使用虚构的本地演示数据。[查看多端预览与交互 →](docs/mobile-preview.md)*
+[查看多端演示与交互 →](docs/mobile-preview.md)
 
 ## 让 AI 进入企业的日常工作
 
-AI Builder 帮助团队编写企业业务应用，应用内业务助手帮助员工查询和办理业务。在电脑更换案例中，员工用自然语言提出需求，模型查询设备信息、创建一条申请，并给出对应业务记录入口。
+AI Builder 帮助团队编写企业业务应用。在电脑更换示例中，业务助手查询设备、提交申请并提供记录详情入口。
 
-[![企业业务助手：匿名化后真实模型只读查询本人设备](assets/screenshots/builder-enterprise-assistant.png)](docs/enterprise.md)
+[![业务助手在演示环境中查询设备](assets/screenshots/builder-enterprise-assistant.png)](docs/enterprise.md)
 
-*已实测设备查询、单条申请创建与对应记录入口；主管页面审批已进入待交付。改名后只读查询并重新截图，保留原申请。业务源码由产品内 AI Builder 编写，人工完成企业模板初始化、账号与私有运行配置及验收。[查看企业 AI 化架构与真实案例 →](docs/enterprise.md)*
+[查看电脑更换申请演示 →](docs/enterprise.md#电脑更换申请演示)
 
 ## 开始体验
 

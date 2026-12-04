@@ -1,10 +1,10 @@
-# AI Builder 创建的小程序与 Android 应用
+# 微信小程序与 Android 演示
 
-从业务需求出发，让产品内 AI Builder 创建原生工程、实现页面和状态处理、执行构建，再到真实目标端操作。“某某工作台”以虚构的企业待办和采购审批为例，展示这条路径的实际结果。
+“某某工作台”展示查看企业待办、打开详情和处理采购审批的操作。
 
 [文档目录](README.md) · [功能全景](features.md) · [核心功能 UI](showcase.md) · [企业应用与 AI 协作](enterprise.md)
 
-两个工程均由产品内 AI Builder 从空项目生成，过程中由人工补充指令。Android 还经过人工选择项目的官方执行镜像；业务功能由 AI Builder 编写，没有导入此前的独立演示应用；本次按展示需要，人工修改应用名称与演示姓名后重新构建截图。本次未发布。
+AI Builder 负责生成工程、编写业务功能和构建，人工补充指令、选择 Android 构建环境，并在独立模拟器中安装和验收。
 
 | 目标端 | 实际运行方式 | 已验证的行为 |
 | --- | --- | --- |
@@ -13,35 +13,27 @@
 
 ## 微信小程序
 
-系统工作台将 AI Builder、应用工程与小程序设备预览放在同一个页面，便于对照需求和运行效果继续调整。本次改名后从原项目重新构建，截图展示同一工程的实际预览。
+工作台把 AI Builder、应用工程与小程序游客预览放在同一页面。
 
-![Buildploy 系统中的原应用工程与微信小程序实际预览](../assets/screenshots/builder-miniapp-system.png)
-
-*实际系统 UI，预览内容来自该项目的固定源码和平台运行操作。*
+![Buildploy 工作台中的小程序工程与游客预览](../assets/screenshots/builder-miniapp-system.png)
 
 ![AI Builder 生成的小程序：首页待办与审批后统计](../assets/screenshots/builder-miniapp-preview.png)
 
 ![小程序审批结果：意见已保留，申请进入待交付](../assets/screenshots/builder-miniapp-approval.png)
 
-原始验收由 AI Builder 在真实页面中填写意见并批准采购申请；本次改名后在新的游客预览会话中，由人工通过相同页面重新验证。申请进入“待交付”，返回首页后，待审批／待交付／已处理统计更新为 1／1／1。批准不代表已完成交付。
-
-此案例使用游客身份与本地虚构数据。关闭重启后的持久化、真实微信登录、授权、支付及上传开发版未纳入本次验证。
+AI Builder 在游客预览里填写意见并批准了一条演示采购申请。人工复验时，申请进入待交付，首页的待审批、待交付和已处理统计均为 1。
 
 ## Android 应用
 
-AI Builder 创建 Kotlin / Jetpack Compose 工程并完成实际 APK 构建。系统 UI 展示原项目、源码与构建记录；本次平台内设备预览遇到辅助组件协议或能力不匹配，尚未通过。
+AI Builder 创建 Android 工程并构建 APK。工作台截图展示项目和构建记录，以下运行画面来自人工安装 APK 后使用的独立 Android 模拟器。
 
 ![Buildploy 系统中的 Android AI Builder 工程与执行记录](../assets/screenshots/builder-android-system.png)
 
-*实际系统 UI。平台内设备预览未通过，不能将下面的本地验收画面视为平台内预览成功。*
-
-在保留 AI Builder 已修正的系统栏安全区逻辑后，人工修改展示名称并重新构建 APK，核对构建产物与安装后文件的摘要一致，再在本次专属 Android 模拟器中验证页面和本地业务状态。匿名化 APK 在另一台独立模拟器中重新安装验收，原模拟器及其数据保留。
-
-![AI Builder 产出的 Android APK 在专属模拟器中实际启动](../assets/screenshots/builder-android-preview.png)
+![在独立 Android 模拟器中打开待办首页](../assets/screenshots/builder-android-preview.png)
 
 ![Android 申请详情：批准后进入已批准待交付状态](../assets/screenshots/builder-android-detail.png)
 
-已验证：从三条待办进入详情并批准，统计由 3／0／0 更新为 2／1／0；重新打开详情时不能重复批准，关闭并重新启动应用后继续保留状态。这里的业务数据为本地演示数据，未接入真实企业后端或身份权限。
+人工在独立模拟器中打开待办详情并批准一条演示申请，待审批、待交付和已处理统计由 3／0／0 更新为 2／1／0。复验覆盖了防止重复审批与重启后保留状态。
 
 ## 从预览继续交付
 

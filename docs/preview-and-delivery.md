@@ -20,7 +20,7 @@
 
 小程序预览使用对应的微信目标端环境。游客预览成功只证明该环境下的游客预览可用。真实微信登录、上传开发版、支付和其他微信能力需要各自的账号、配置和实际验证。
 
-配置入口与 AppID、私钥和网络要求见[微信小程序配置](wechat-miniapp-configuration.md)。现有游客预览案例的范围见[小程序与 Android 实际预览](mobile-preview.md)。
+配置入口与 AppID、私钥和网络要求见[微信小程序配置](wechat-miniapp-configuration.md)。现有游客预览案例的范围见[小程序与 Android 演示](mobile-preview.md)。
 
 ## 微信小游戏
 
