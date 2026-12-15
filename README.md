@@ -4,6 +4,8 @@
 
 与 AI 一起构建 **Web、微信小程序与 Android 应用**，连接业务数据和处理流程，在对应目标端预览、验证与交付。企业还可以构建通过自然语言使用业务能力的企业应用，并按需选择 **云端服务或私有化部署**。
 
+也可以让 AI Builder 直接制作办公文档，把选好的文件发布到同一个内容站点。[看看一条指令生成的 PPT、Excel 和 Word 文件](docs/showcase.md#用-ai-制作并分享办公文档)。
+
 [产品能力](docs/features.md) · [整体架构](docs/architecture.md) · [快速入门](docs/quick-start.md) · [AI Builder 使用](docs/ai-builder.md) · [更新日志](docs/updates/README.md)
 
 [在线文档](https://www.buildploy.com/docs/) · [进入工作台](https://code.buildploy.com/) · [访问官网](https://www.buildploy.com/) · [反馈问题](https://github.com/zbw911/buildploy/issues/new/choose)
@@ -17,6 +19,7 @@
 | 你想完成的事 | Buildploy 提供的能力 |
 | --- | --- |
 | 把业务想法变成应用 | 用自然语言与 AI 协作，查看和调整项目源码，逐步完善页面与功能。 |
+| 制作和分享办公文档 | 生成演示文稿、表格、文档和 PDF，在「作品」中找回文件，预览、下载原件或发布分享。 |
 | 让页面连接业务 | 通过数据源、业务工作流与 API，把界面操作和业务处理接起来。 |
 | 预览并交付多端应用 | 在 Web、微信小程序与 Android 的对应环境中预览应用、验证关键操作，再按目标打包交付。 |
 | 使用自己的工程与工具 | 通过 Windows 桌面版接入本地 Git 工程，结合 Android、微信等原生工具推进开发。 |
@@ -33,7 +36,7 @@
 | --- | --- |
 | [功能全景](docs/features.md) | 从需求表达、协作开发到运行验证和交付的完整路径。 |
 | [整体架构](docs/architecture.md) | 工作台、AI、项目工程、业务资源与交付目标如何连接。 |
-| [核心功能 UI](docs/showcase.md) | 查看企业应用和小程序演示，以及工作台、业务流程、数据与交付入口。 |
+| [核心功能 UI](docs/showcase.md) | 打开办公文档实例，查看企业应用、小程序和工作台的实际界面。 |
 | [小程序与 Android 演示](docs/mobile-preview.md) | 查看小程序游客预览和 Android 模拟器里的界面与操作。 |
 | [桌面版支持](docs/desktop.md) | Windows 客户端、本地 Git 工程、工具检测与原生目标端验证。 |
 | [企业应用与 AI 协作](docs/enterprise.md) | 用图解和案例了解 AI 如何连接企业数据、业务工具、权限和人工流程。 |

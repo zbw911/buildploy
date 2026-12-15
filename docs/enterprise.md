@@ -35,7 +35,7 @@
 
 ![演示申请经主管审批后进入待交付，审批意见已保留](../assets/screenshots/builder-enterprise-approval.png)
 
-*审批后进入待交付，后续设备交接由对应人员办理。[查看员工权限与回看画面](../assets/screenshots/builder-enterprise-employee-permissions.png) · [查看审批后助手读取的状态](../assets/screenshots/builder-enterprise-assistant-status.png)*
+*审批后进入待交付，后续设备交接由对应人员办理。<a href="../assets/screenshots/builder-enterprise-employee-permissions.png" target="_blank" rel="noopener noreferrer">查看员工权限与回看画面</a> · <a href="../assets/screenshots/builder-enterprise-assistant-status.png" target="_blank" rel="noopener noreferrer">查看审批后助手读取的状态</a>*
 
 ## 可扩展场景：销售分析
 

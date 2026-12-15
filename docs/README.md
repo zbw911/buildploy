@@ -1,6 +1,6 @@
 # Buildploy 文档导航
 
-建议先了解 Buildploy 的产品能力和整体架构，再开始构建应用。准备动手时，可以直接进入快速入门。
+想做应用，可以从[订单管理快速入门](quick-start.md)开始。想制作汇报材料，可以先看[一条指令生成三份办公文档](showcase.md#用-ai-制作并分享办公文档)。
 
 ## 产品
 
@@ -14,18 +14,19 @@
 ## 开始使用
 
 - [快速入门](quick-start.md)：通过订单应用完成需求说明、源码检查、预览和迭代。
-- [AI Builder 使用](ai-builder.md)：在同一项目和会话中组织需求、检查修改并继续迭代。
+- [AI Builder 使用](ai-builder.md)介绍如何从示例开始，使用技能制作文档或构建应用。
 - [常见问题](faq.md)：查找产品入口、目标端和运行结果相关说明。
 
 ## 配置与交付
 
 - [模型及资源自主接入](model-and-resource-access.md)：查看模型、业务资源和交付凭据的配置方式与支持范围。
-- [预览验证与交付](preview-and-delivery.md)：核对 Web、小程序与 Android 的运行和交付结果。
+- [预览验证与交付](preview-and-delivery.md)介绍如何预览作品、发布内容站点和选择应用预览版本。
 - [微信小程序配置](wechat-miniapp-configuration.md)：配置 AppID、上传私钥、服务器出口 IP 白名单及业务登录。
 - [桌面版支持](desktop.md)：了解 Windows 工作台、本地工程与原生工具接入。
 
 ## 案例
 
+- [用 AI 制作并分享办公文档](showcase.md#用-ai-制作并分享办公文档)提供 PPT、Excel 和 Word 在线预览。
 - [多 Agent 协作搭建网页桌面](showcase.md#多-agent-协作搭建网页桌面)：查看四个角色的分工，并试用网页演示。
 - [核心功能 UI](showcase.md)：查看工作台、业务流程、数据和交付案例。
 - [小程序与 Android 演示](mobile-preview.md)：查看游客预览和独立模拟器中的运行画面与交互范围。

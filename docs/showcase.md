@@ -1,14 +1,37 @@
 # 核心功能 UI
 
-查看网页桌面、企业应用与小程序的演示，再通过“订单运营台”了解业务流程、数据与交付入口。
+打开 AI 制作的办公文档，试用网页桌面，或通过企业应用、小程序和订单运营台了解工作台的使用方式。
 
 [文档目录](README.md) · [整体架构](architecture.md) · [功能全景](features.md)
+
+## 用 AI 制作并分享办公文档
+
+为了向同事介绍 Buildploy，我们用一条指令生成了 7 页 PPT、列有 13 项功能的 Excel 清单和 2 页 Word 简介。
+
+<a href="https://p5zsc6qxhce-web-a07706bef763039a32f11ced.runapp.buildploy.com/previews/6dd1d4974e57b24257262392b255181b2b3cc608-pptx.pdf" target="_blank" rel="noopener noreferrer">预览 PPT</a> · <a href="https://p5zsc6qxhce-web-a07706bef763039a32f11ced.runapp.buildploy.com/previews/6c8324b7067bfc372afa72406ba02107d0ca75ec-xlsx.html" target="_blank" rel="noopener noreferrer">查看 Excel 清单</a> · <a href="https://p5zsc6qxhce-web-a07706bef763039a32f11ced.runapp.buildploy.com/previews/384d8ac138e7c7068bfe798d0d25cadb1904620c-docx.pdf" target="_blank" rel="noopener noreferrer">阅读 Word 简介</a>
+
+在 AI Builder 新会话中写明主题和每份文件的用途。
+
+> 请制作一份介绍 Buildploy 系统功能的 PPT，大约 7 页。同时生成一个 Excel 表格，列出系统功能清单，再制作一份 Word 文档，用于简要介绍这个系统。
+
+<p style="display:flex;align-items:center;gap:2%">
+  <img src="../assets/screenshots/office-works.png" alt="项目资源中的作品列表，包含 Excel 功能清单、PPT 系统介绍和 Word 系统简介" width="32.4%">
+  <img src="../assets/screenshots/office-result-cards.png" alt="AI Builder 会话中的 PPT 封面和三份文件的预览、下载、发布入口" width="65.6%">
+</p>
+
+在会话里点击 PPT 封面可翻页查看，点击文件卡片上的「下载」可保存原件。离开会话后，仍能在「项目资源 → 作品」中找到这三份文件。
+
+打开 Excel 清单，可以切换「功能清单」和「阅读说明」两个工作表。要给每项功能分配负责人，可以在原会话里说「在功能清单最后加一列负责人，留空待填。其他文件保持原样」。
+
+最后，我们在「项目发布」中勾选了三份文件，发布到同一个内容站点。读者可以通过上方链接分别预览，也可以从站点目录下载原件。
+
+[从新会话开始制作](ai-builder.md#从新会话开始) · [查看文档预览方式](preview-and-delivery.md#预览作品) · [了解内容站点的发布范围](preview-and-delivery.md#发布内容站点)
 
 ## 多 Agent 协作搭建网页桌面
 
 这个案例用 AI Builder 把桌面界面设计做成可在浏览器里操作的网页。项目指令为一个主 Agent 和三个子 Agent 约定了分工。
 
-<a href="../assets/downloads/multi-agent-web-desktop/AGENTS.md" download="AGENTS.md">下载案例 AGENTS.md</a> · [打开网页桌面演示](https://puc9cqlan15.runapp.buildploy.com/apps/windows-desktop/)
+<a href="../assets/downloads/multi-agent-web-desktop/AGENTS.md" download="AGENTS.md">下载案例 AGENTS.md</a> · <a href="https://puc9cqlan15.runapp.buildploy.com/apps/windows-desktop/" target="_blank" rel="noopener noreferrer">打开网页桌面演示</a>
 
 | 角色 | 分工 |
 | --- | --- |
